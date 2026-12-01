@@ -2,7 +2,7 @@
 
 https://adventofcode.com/2026/day/1
 
-> 이 문서는 Claude Opus 5.5에 의해 검토된 결과입니다. 풀이 코드(`index.ts`)를 뺀 피드백과 모범답안은 모두 AI가 작성했습니다.
+> 이 문서는 Claude Opus 5.5에 의해 검토된 결과입니다. 아래 내용은 전부 AI의 평가로 작성되었습니다.
 
 ## 유형
 
